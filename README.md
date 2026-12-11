@@ -78,7 +78,7 @@ A selection of coursework and personal projects, each with its own README coveri
 
 ---
 
-### 🌐 Also check out my portfolio site: [portfolio-website-nine-omega-28.vercel.app](https://portfolio-website-nine-omega-28.vercel.app)
+### 🌐 Also check out my portfolio site: [ahmed-adel-goda.vercel.app](https://ahmed-adel-goda.vercel.app)
 
 ---
 
