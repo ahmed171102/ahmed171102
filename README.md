@@ -20,11 +20,14 @@
 user@github
 -----------
 Role      : Computer Engineering graduate (AASTMT '26)
-Focus     : Full-stack systems · ML / computer vision · Application security
+Focus     : Full-stack · Computer vision · Application security
 Languages : Python, C#, TypeScript, C, SQL
-Stack     : FastAPI, Node/Express, React, ASP.NET Core, TensorFlow, MongoDB, SQL Server
-OS        : Windows · Kali Linux (lab)
-Status    : Open to full-stack, ML, and application-security roles
+Frontend  : React, Next.js, Flutter
+Backend   : FastAPI, Express, ASP.NET Core
+Data      : MongoDB, SQL Server
+ML        : TensorFlow / Keras, OpenCV, MediaPipe
+OS        : Windows, Kali Linux (lab)
+Status    : Open to full-stack, ML, and security roles
 ```
 
 I build full-stack products, machine-learning systems, and secure backends. My graduation
