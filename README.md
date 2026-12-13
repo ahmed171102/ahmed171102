@@ -18,23 +18,24 @@
 
 <table>
 <tr>
-<td width="240" valign="top">
-<img src="assets/portrait.png" width="220" alt="Ahmed Adel Goda" />
+<td width="220" valign="top">
+<img src="assets/portrait.png" width="200" alt="Ahmed Adel Goda" />
 </td>
 <td valign="top">
 
 ```yaml
 user@github
 -----------
-Role      : Computer Engineering graduate (AASTMT '26)
-Focus     : Full-stack · Computer vision · Application security
+Role      : Computer Engineering graduate
+Location  : Cairo, Egypt · AASTMT '26
+Focus     : Full-stack · CV · App security
 Languages : Python, C#, TypeScript, C, SQL
 Frontend  : React, Next.js, Flutter
 Backend   : FastAPI, Express, ASP.NET Core
 Data      : MongoDB, SQL Server
-ML        : TensorFlow / Keras, OpenCV, MediaPipe
+ML        : TensorFlow, OpenCV, MediaPipe
 OS        : Windows, Kali Linux (lab)
-Status    : Open to full-stack, ML, and security roles
+Status    : Open to full-stack, ML, security
 ```
 
 </td>
