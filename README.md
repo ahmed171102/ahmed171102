@@ -16,6 +16,13 @@
 
 ### `~$ neofetch --profile`
 
+<table>
+<tr>
+<td width="240" valign="top">
+<img src="assets/portrait.png" width="220" alt="Ahmed Adel Goda" />
+</td>
+<td valign="top">
+
 ```yaml
 user@github
 -----------
@@ -29,6 +36,10 @@ ML        : TensorFlow / Keras, OpenCV, MediaPipe
 OS        : Windows, Kali Linux (lab)
 Status    : Open to full-stack, ML, and security roles
 ```
+
+</td>
+</tr>
+</table>
 
 I build full-stack products, machine-learning systems, and secure backends. My graduation
 project, **Eshara**, is a bilingual sign-language recognition platform. My security work
